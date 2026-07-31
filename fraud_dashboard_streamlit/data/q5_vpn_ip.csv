@@ -1,0 +1,5 @@
+used_vpn,ip_country_mismatch,fraud_rate_pct
+False,False,1.088474970896391
+True,False,3.688029020556227
+False,True,7.0688030160226205
+True,True,15.238095238095239
